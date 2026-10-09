@@ -3,7 +3,7 @@ Ce wiki reprend toute la documentation du projet-démo utilisé comme fil rouge 
 Il contient : 
 
 - Le [[cahier des charges|Cahier des charges]]
-- [[Le diagrammes Use Case et les fiches correspondantes]]
+- Le [[diagrammes Use Case et les fiches correspondantes|Diagramme Use Case et fiches]]
 - [[Le diagramme de classes]]
 - [[Quelques diagrammes de séquence]]
 
