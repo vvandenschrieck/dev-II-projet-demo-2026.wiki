@@ -162,9 +162,9 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
 - **EF-02.1** Le système lance périodiquement des batteries de tests complets (disponibilité et performances) sur l'ensemble des sites.
 - **EF-02.2** La fréquence de test est configurable, avec une valeur de 10 minutes par défaut.
 - **EF-02.3** L'utilisateur visualise sur un écran unique la liste des sites web avec leur statut au niveau de disponibilité (RM-06) et de performance (RM-08).
-- **EF-02.7** L'écran indique l'horodatage du dernier test de chaque site.
-- **EF-02.8** L'affichage est rafraîchi automatiquement à chaque nouveau résultat, sans action de l'utilisateur.
-- **EF-02.9** Les sites présentant un souci sont visuellement mis en évidence.
+- **EF-02.4** L'écran indique l'horodatage du dernier test de chaque site.
+- **EF-02.5** L'affichage est rafraîchi automatiquement à chaque nouveau résultat, sans action de l'utilisateur.
+- **EF-02.6** Les sites présentant un souci sont visuellement mis en évidence.
 
 **Données impliquées :** D-01 (données du site), D-02 (données de test de disponibilité), D-03 (données de test de performance)
 
@@ -228,4 +228,4 @@ Le projet sera considéré comme terminé lorsque :
 | Q-04 | Pour la disponibilité Layer 3, quels sont les paramétrages à prévoir ? Nombre/fréquences des sondes ? Quel taux de réussite ? | M. Durant | RM-01 | Ouverte |
 | Q-05 | Comment l'hôte est-il déduit de l'URL ? Comment gérer la résolution DNS, IPv4/IPv6, plusieurs IP et les sites derrière un CDN ? | M. Durant | RM-01, RM-02 | Ouverte |
 | Q-06 | RGPD : quelles données personnelles sont réellement traitées (URL clients, logs) ? La conservation « durée du contrat » est-elle compatible ? | M. Durant | Contraintes, D-01 | Ouverte |
-| Q-7 | Timeout : Après combien de temps sans réponse un test est-il considéré comme échoué? | M. Durant | EF-03.5 | Ouverte |
+| Q-07 | Timeout : Après combien de temps sans réponse un test est-il considéré comme échoué? | M. Durant | EF-03.5 | Ouverte |
