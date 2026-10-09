@@ -150,7 +150,7 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
 - **EF-01.5** L'utilisateur peut supprimer des pages associées à un site Web, à l'exception de sa page principale.
   - *Critères d'acceptation* :
     - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui existe dans le système.  Le retrait est effectué.
-    - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui n'existe pas dans le système.  Le retrait est effectué
+    - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui n'existe pas dans le système => refus
 
 
 **Données impliquées :** D-01 (données du site)
