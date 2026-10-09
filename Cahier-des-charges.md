@@ -14,8 +14,8 @@
 | v0.2 | 01/10/2026 | Ajout de précisions concernant les tests à appliquer | Aucun | 
 | v0.3 | 02/10/2026 | Identification de zones d'ombre et ajout de questions ouvertes | Relecture par Claude Sonnet 5.5 | 
 | v0.4 | 04/10/2026 | Ajout des livrables | Aucun | 
-| v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par IA. | 
-| v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Aucun | 
+| v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par Claude Sonnet 5.5. | 
+| v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Relecture par Claude Sonnet 5.5 | 
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
