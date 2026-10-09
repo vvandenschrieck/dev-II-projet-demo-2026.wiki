@@ -15,7 +15,7 @@
 | v0.3 | 02/10/2026 | Identification de zones d'ombre et ajout de questions ouvertes | Relecture par Claude Sonnet 5.5 | 
 | v0.4 | 04/10/2026 | Ajout des livrables | Aucun | 
 | v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par IA. | 
-| v0.6 | 09/10/2026 | Mise à jour des exigences | Aucun | 
+| v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Aucun | 
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
@@ -159,12 +159,10 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
 
 **Exigences :**
 
-- **EF-02.1** Le système lance périodiquement des batteries de tests complets (disponibilité et performances) sur l'ensemble des sites.
-- **EF-02.2** La fréquence de test est configurable, avec une valeur de 10 minutes par défaut.
-- **EF-02.3** L'utilisateur visualise sur un écran unique la liste des sites web avec leur statut au niveau de disponibilité (RM-06) et de performance (RM-08).
-- **EF-02.4** L'écran indique l'horodatage du dernier test de chaque site.
-- **EF-02.5** L'affichage est rafraîchi automatiquement à chaque nouveau résultat, sans action de l'utilisateur.
-- **EF-02.6** Les sites présentant un souci sont visuellement mis en évidence.
+- **EF-02.1** L'utilisateur visualise sur un écran unique la liste des sites web avec leur statut au niveau de disponibilité (RM-06) et de performance (RM-08).
+- **EF-02.2** L'écran indique l'horodatage du dernier test de chaque site.
+- **EF-02.3** L'affichage est rafraîchi automatiquement à chaque nouveau résultat, sans action de l'utilisateur.
+- **EF-02.4** Les sites présentant un souci sont visuellement mis en évidence.
 
 **Données impliquées :** D-01 (données du site), D-02 (données de test de disponibilité), D-03 (données de test de performance)
 
@@ -176,6 +174,8 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
 - **EF-03.4** L'utilisateur peut également déclencher une batterie de tests sur l'ensemble des sites.
 - **EF-03.5** Un test qui dépasse un délai maximal (timeout, à définir, voir Q-07) est considéré en échec.
 - **EF-03.6** Le système ne modifie ni n'instrumente le code des sites surveillés (périmètre 2.3).
+- **EF-03.7** Le système lance périodiquement des batteries de tests complets (disponibilité et performances) sur l'ensemble des sites.
+- **EF-03.8** La fréquence de test est configurable, avec une valeur de 10 minutes par défaut.
 
 ### 3.2. Exigences non fonctionnelles
 
