@@ -1,2 +1,9 @@
 Ce wiki reprend toute la documentation du projet-démo utilisé comme fil rouge dans le cadre du cours de développement informatique II. 
 
+Il contient : 
+
+- [[Le cahier des charges]]
+- [[Le diagrammes Use Case et les fiches correspondantes]]
+- [[Le diagramme de classes]]
+- [[Quelques diagrammes de séquence]]
+
