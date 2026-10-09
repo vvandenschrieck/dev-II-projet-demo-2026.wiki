@@ -223,7 +223,7 @@ Le projet sera considéré comme terminé lorsque :
 | ID | Question | À poser à | Éléments impactés | Statut |
 |---|---|---|---|---|
 | Q-01 | Quelle fréquence pour les tests ? Cela a un impact sur le volume de données à sauvegarder. Quelle est la durée de l'historique à maintenir ? | M. Durant | D-02 | Ouverte |
-| Q-02 | Que faire si un hébergeur bloque les sondes ICMP ? Un site sera déclaré indisponible alors qu'il est peut-être tout à fait fonctionnel. | M. Durant | RM-03, RM-06, EF-03.2 | Ouverte |
+| Q-02 | Que faire si un hébergeur bloque les sondes ICMP ? Un site sera déclaré indisponible alors qu'il est peut-être tout à fait fonctionnel. | M. Durant | RM-01, RM-06, EF-03.2 | Ouverte |
 | Q-03 | Comment le temps de chargement applicatif doit-il être mesuré ? Chargement du HTML uniquement, ou bien de l'ensemble des ressources de la page dans le navigateur ? Faut-il suivre les redirections ? | M. Durant | RM-03, RM-04, RM-08 | Ouverte |
 | Q-04 | Pour la disponibilité Layer 3, quels sont les paramétrages à prévoir ? Nombre/fréquences des sondes ? Quel taux de réussite ? | M. Durant | RM-01 | Ouverte |
 | Q-05 | Comment l'hôte est-il déduit de l'URL ? Comment gérer la résolution DNS, IPv4/IPv6, plusieurs IP et les sites derrière un CDN ? | M. Durant | RM-01, RM-02 | Ouverte |
