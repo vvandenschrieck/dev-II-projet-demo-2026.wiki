@@ -18,6 +18,18 @@
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
+### Table des matières
+
+1. [Contexte](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#1-contexte)
+2. [Description générale](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#2-description-générale) (dont [règles métier](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#24-règles-métier) et [données](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#25-données))
+3. Exigences [fonctionnelles](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#31-exigences-fonctionnelles) et [non fonctionnelles](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#32-exigences-non-fonctionnelles)
+4. [Contraintes](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#4-contraintes)
+5. [Enveloppe budgétaire](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#5-enveloppe-budgétaire)
+6. [Planification et livrables](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#6-planification-et-livrables)
+7. [Validation du projet](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#7--validation-du-projet)
+8. [Questions ouvertes](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Cahier-des-charges#8-questions-ouvertes)
+
+
 ### Convention d'identification
 
 | Élément | Format | Exemple |
