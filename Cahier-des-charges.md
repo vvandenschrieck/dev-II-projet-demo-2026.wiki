@@ -15,6 +15,7 @@
 | v0.3 | 02/10/2026 | Identification de zones d'ombre et ajout de questions ouvertes | Relecture par Claude Sonnet 5.5 | 
 | v0.4 | 04/10/2026 | Ajout des livrables | Aucun | 
 | v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par IA. | 
+| v0.6 | 09/10/2026 | Mise à jour des exigences | Aucun | 
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
@@ -120,7 +121,7 @@ Le produit visé doit permettre la surveillance de la disponibilité et des perf
 
 | ID | Fonctionnalité | Acteur(s) | Priorité |
 |---|---|---|---|
-| F-01 | Ajouter un site web à surveiller | Utilisateur | Indispensable |
+| F-01 | Gérer les sites Web à surveiller | Utilisateur | Indispensable |
 | F-02 | Consulter l'état global des sites web | Utilisateur | Indispensable |
 | F-03 | Lancer un test sur un site web | Utilisateur | Indispensable |
 | F-04 | Examiner l'historique d'un site web | Utilisateur | Souhaitable |
@@ -131,20 +132,26 @@ Le MVP sera basé sur une version allégée des fonctionnalités F-01 à F-02 : 
 
 Les fonctionnalités F-01 à F-03 sont détaillées ci-dessous sous forme d'exigences. Les autres fonctionnalités seront précisées au fur et à mesure de l'avancement du projet, après ajustement du périmètre et validation par M. Durant.
 
-#### F-01 : Ajouter un site web à surveiller
+#### F-01 : Gérer les sites web à surveiller
 
-L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du site et en lui donnant un nom. Il ajoute ensuite les URIs des pages à surveiller.
+L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du site et en lui donnant un nom. Il ajoute ensuite les URIs des pages à surveiller. Il peut ensuite modifier ou supprimer des sites ou des pages.  
 
 **Exigences :**
 
-- **EF-01.1** L'ajout d'un site est refusé si le nom du site existe déjà dans le système.
+- **EF-01.1** Un site est ajouté dans le système avec son URI principal et un nom permettant de l'identifier de manière unique.  La première page est créée sur base de l'URI principal. 
+- **EF-01.2** L'ajout ou la modification d'un site est refusé si le nom du site existe déjà dans le système.
   - *Critère d'acceptation* : le site dénommé « ClientABC » est déjà dans le système. L'ajout d'un nouveau site avec ce même nom est refusé.
-- **EF-01.2** L'ajout d'un site est refusé si l'URI principale est vide.
+- **EF-01.3** L'ajout ou la modification d'un site est refusé si l'URI principale est vide.
   - *Critère d'acceptation* : ajout URI vide ⇒ refus.
-- **EF-01.3** L'utilisateur peut entrer des pages supplémentaires, identifiées par un nom de page unique pour ce site et par une URI.
+- **EF-01.4** L'utilisateur peut entrer des pages supplémentaires, identifiées par un nom de page unique pour ce site et par une URI.
   - *Critères d'acceptation* :
     - Sur le site « ClientABC », l'utilisateur ajoute une page « PageA » et une page « PageB ». Les deux pages sont correctement ajoutées.
     - Sur le site « ClientABC », l'utilisateur ajoute deux fois une page « PageA ». Le second ajout est refusé.
+- **EF-01.5** L'utilisateur peut supprimer des pages associées à un site Web, à l'exception de sa page principale.
+  - *Critères d'acceptation* :
+    - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui existe dans le système.  Le retrait est effectué.
+    - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui n'existe pas dans le système.  Le retrait est effectué
+
 
 **Données impliquées :** D-01 (données du site)
 
