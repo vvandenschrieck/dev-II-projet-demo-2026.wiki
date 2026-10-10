@@ -10,10 +10,10 @@ Fichier source : [use-case-projet-demo.drawio](https://github.com/user-attachmen
 # Fiches Use Case
 
 - F-01 est détaillé en plusieurs cas d’utilisation, selon les opérations à appliquer au site web. 
-    - F-01a : Ajouter un site web
-    - F-01b : Ajouter une page à un site web
+    - [F-01a : Ajouter un site web](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-01a--ajouter-un-site-web)
+    - [F-01b : Ajouter une page à un site web](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-01b--ajouter-une-page-a-un-site-web)
 - F-02 - Consulter l'état global : simple consultation de données, Use-Case non développé. 
-- F-03 - Exécuter une batterie de tests
+- [F-03 - Exécuter une batterie de tests](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-03--executer-une-batterie-de-tests)
 - F-04, F-05, F-06 : non développés. 
 
 ## F-01a : Ajouter un site web
