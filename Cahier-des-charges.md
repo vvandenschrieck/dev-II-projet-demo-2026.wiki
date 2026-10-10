@@ -16,6 +16,7 @@
 | v0.4 | 04/10/2026 | Ajout des livrables | Aucun | 
 | v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par Claude Sonnet 5.5. | 
 | v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Relecture par Claude Sonnet 5.5 | 
+| v0.7 | 10/10/2026 | Ajout critère d'unicité des pages web | Aucun | 
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
@@ -151,7 +152,7 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
   - *Critères d'acceptation* :
     - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui existe dans le système.  Le retrait est effectué.
     - Sur le site « ClientABC », l'utilisateur supprime la page PageA, qui n'existe pas dans le système => refus
-
+- **EF-01.6** Le système s'assure que les pages d'un site web sont toutes différentes (critère d'unicité = URL) 
 
 **Données impliquées :** D-01 (données du site)
 
