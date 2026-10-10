@@ -10,6 +10,8 @@ Fichier source : [use-case-projet-demo.drawio](https://github.com/user-attachmen
 # Fiches Use Case
 
 - F-01 est détaillé en plusieurs cas d’utilisation, selon les opérations à appliquer au site web. 
+    - F-01a : Ajouter un site web
+    - F-01b : Ajouter une page à un site web
 - F-02 - Consulter l'état global : simple consultation de données, Use-Case non développé. 
 - F-03 - Exécuter une batterie de tests
 - F-04, F-05, F-06 : non développés. 
