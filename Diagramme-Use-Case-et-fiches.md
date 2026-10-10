@@ -13,7 +13,7 @@ Fichier source : [use-case-projet-demo.drawio](https://github.com/user-attachmen
     - [F-01a : Ajouter un site web](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-01a--ajouter-un-site-web)
     - [F-01b : Ajouter une page à un site web](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-01b--ajouter-une-page-à-un-site-web)
 - F-02 - Consulter l'état global : simple consultation de données, Use-Case non développé. 
-- [F-03 - Exécuter une batterie de tests](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-03--exécuter-une-batterie-de-tests)
+- [F-03 - Lancer un test sur un site web](https://github.com/vvandenschrieck/dev-II-projet-demo-2026/wiki/Diagramme-Use-Case-et-fiches#f-03--lancer-un-test-sur-un-site-web)
 - F-04, F-05, F-06 : non développés. 
 
 ## F-01a : Ajouter un site web
@@ -86,7 +86,7 @@ L'utilisatrice souhaite ajouter une page à un site web.
 - **Exigences couvertes :** EF-01.4, EF-01.6
 - **Données impliquées :** D-01 (lecture / création)
 
-## F-03 : Exécuter une batterie de tests
+## F-03 : F-03 - Lancer un test sur un site web
 
 | Version | Date | Modification | Usage IA |
 |---|---|---|---|
