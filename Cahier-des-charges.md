@@ -85,12 +85,12 @@ Le produit visé doit permettre la surveillance de la disponibilité et des perf
 
 ### 2.4. Règles métier
 
-- **RM-01** : Un site est considéré indisponible au niveau Layer 3 si un ping vers l'hôte échoue (taux de succès = 0 %).
-- **RM-02** : Un site est considéré indisponible au niveau Layer 4 si les ping passent mais les ports 80/443 sont fermés ou filtrés au niveau de l'hôte.
+- **RM-01** : Un site est considéré indisponible au niveau Layer 3 si moins de la moitié des sondes ICMP envoyées aboutissent (taux de succès < 50 %).
+- **RM-02** : Un site est considéré indisponible au niveau Layer 4 si les ports 80 et 443 sont fermés ou filtrés au niveau de l'hôte.
 - **RM-03** : Un site est considéré indisponible au niveau applicatif s'il est disponible au niveau Layer 3 et Layer 4 mais aucune de ses pages ne se charge, ou elles se chargent mais avec une erreur HTTP 4xx ou 5xx.
 - **RM-04** : Un site est considéré partiellement indisponible au niveau applicatif si au moins une de ses pages ne se charge pas ou se charge avec une erreur HTTP 4xx ou 5xx mais que d'autres pages se chargent correctement.
 - **RM-05** : Une batterie de tests de disponibilité contient les tests Layer 3, Layer 4 et applicatif.
-- **RM-06** : Le statut global de disponibilité d'un site est défini sur base d'une batterie de tests de disponibilité. Un site est considéré comme disponible si tous les tests sont positifs. Il est partiellement indisponible si les tests Layer 3 et Layer 4 sont positifs mais certains tests applicatifs sont négatifs. Il est indisponible s'il est indisponible au niveau Layer 3 ou au niveau Layer 4 ou au niveau applicatif.
+- **RM-06** : Le statut global de disponibilité d'un site est défini sur base d'une batterie de tests de disponibilité. Un site est considéré comme disponible si tous les tests sont positifs. Il est partiellement indisponible si les tests Layer 3 et Layer 4 sont positifs mais certains tests applicatifs sont négatifs. Il est indisponible s'il est indisponible au niveau Layer 4 ou au niveau applicatif (une disponibilité L4 compense une indisponibilité L3 - cela indique probablement l'ICMP bloqué.)
 - **RM-07** : Une batterie de tests de performances contient les tests suivants :
   - RTT vers l'hôte ;
   - temps de chargement de chaque page.
@@ -107,8 +107,8 @@ Le produit visé doit permettre la surveillance de la disponibilité et des perf
   - *Conservation* : durée du contrat avec le client.
   - *Opérations* : ajout d'un site web, modification de son URI, ajout/retrait de page, suppression d'un site web.
 - **D-02 Test de disponibilité** : Un test de disponibilité est défini par son type (layer 3, layer 4, applicatif), son timestamp, sa cible (site ou page web) et son résultat (OK/KO/inconnu).
-  - *Volume* : dépend de la fréquence. Si fréquence = 1 test par 10 minutes par page, cela peut monter à 6 × 24 × 10, soit près de 1500 tests par jour pour un site de 10 pages.
-  - *Conservation* : à définir avec le client (voir Q-01).
+  - *Volume* : dépend de la fréquence. Si fréquence = 1 test par 15 minutes par page, cela peut monter à 4 × 24 × 20, soit près de 2000 tests par jour pour un site de 20 pages.
+  - *Conservation* : Un mois dans l'application, aggrégation ou archivage après. (voir Q-01)
   - *Opérations* : ajout d'un test, suppression d'un test lorsque sa durée de conservation est dépassée.
 - **D-03 Test de performance** : Un test de performance est défini par son type (RTT ou chargement de page), son timestamp, sa cible (hôte ou page web) et son résultat (valeur ou inconnu).
   - *Volume* : dépend de la fréquence. Si fréquence = 1 test par 10 minutes par page, cela peut monter à 6 × 24 × 10, soit près de 1500 tests par jour pour un site de 10 pages.
@@ -171,7 +171,7 @@ L'utilisateur ajoute un site web à surveiller en précisant l'URI principale du
 #### F-03 : Lancer un test sur un site web
 
 - **EF-03.1** Lorsque l'utilisateur le demande, une batterie de tests de disponibilité est lancée sur un site et le statut de ce site est mis à jour en fonction des résultats (D-02).
-- **EF-03.2** Les tests de disponibilité sont appliqués sur un site dans l'ordre Layer 3 – Layer 4 – Applicatif. Si un test Layer 3 ou Layer 4 échoue, la batterie de tests s'arrête.
+- **EF-03.2** Les tests de disponibilité sont appliqués sur un site dans l'ordre Layer 3 – Layer 4 – Applicatif. Si un test Layer 4 échoue, la batterie de tests s'arrête.
 - **EF-03.3** Lorsque l'utilisateur le demande, une batterie de tests de performance est lancée sur un site et le statut de ce site est mis à jour en fonction des résultats (D-03).
 - **EF-03.4** L'utilisateur peut également déclencher une batterie de tests sur l'ensemble des sites.
 - **EF-03.5** Un test qui dépasse un délai maximal (timeout, à définir, voir Q-07) est considéré en échec.
