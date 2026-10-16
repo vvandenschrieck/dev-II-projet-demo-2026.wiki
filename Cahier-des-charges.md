@@ -19,7 +19,7 @@
 | v0.7 | 10/10/2026 | Ajout critère d'unicité des pages web | Aucun | 
 | v0.8 | 16/10/2026 | Réponses aux questions ouvertes | Aucun | 
  
-**Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
+**Validation par le client M. Durant :** Cahier des charges validé le 16 octobre 2026.
 
 ### Table des matières
 
