@@ -17,6 +17,7 @@
 | v0.5 | 09/10/2026 | Correction d'incohérences, ajout de la section validation | Incohérences repérées par Claude Sonnet 5.5. | 
 | v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Relecture par Claude Sonnet 5.5 | 
 | v0.7 | 10/10/2026 | Ajout critère d'unicité des pages web | Aucun | 
+| v0.8 | 16/10/2026 | Réponses aux questions ouvertes | Aucun | 
  
 **Validation par le client M. Durant :** en attente de réponses aux questions ouvertes.
 
@@ -223,10 +224,10 @@ Le projet sera considéré comme terminé lorsque :
 
 | ID | Question | À poser à | Éléments impactés | Statut |
 |---|---|---|---|---|
-| Q-01 | Quelle fréquence pour les tests ? Cela a un impact sur le volume de données à sauvegarder. Quelle est la durée de l'historique à maintenir ? | M. Durant | D-02 | Ouverte |
-| Q-02 | Que faire si un hébergeur bloque les sondes ICMP ? Un site sera déclaré indisponible alors qu'il est peut-être tout à fait fonctionnel. | M. Durant | RM-01, RM-06, EF-03.2 | Ouverte |
-| Q-03 | Comment le temps de chargement applicatif doit-il être mesuré ? Chargement du HTML uniquement, ou bien de l'ensemble des ressources de la page dans le navigateur ? Faut-il suivre les redirections ? | M. Durant | RM-03, RM-04, RM-08 | Ouverte |
-| Q-04 | Pour la disponibilité Layer 3, quels sont les paramétrages à prévoir ? Nombre/fréquences des sondes ? Quel taux de réussite ? | M. Durant | RM-01 | Ouverte |
-| Q-05 | Comment l'hôte est-il déduit de l'URL ? Comment gérer la résolution DNS, IPv4/IPv6, plusieurs IP et les sites derrière un CDN ? | M. Durant | RM-01, RM-02 | Ouverte |
+| Q-01 | Quelle fréquence pour les tests ? Cela a un impact sur le volume de données à sauvegarder. Quelle est la durée de l'historique à maintenir ? | M. Durant | D-02 | Réponse 16/10 : Par défaut, un test toutes les 15 minutes.  L'historique doit être navigable au moins sur un mois.  Par après, les données pourraient être agrégées ou archivées. |
+| Q-02 | Que faire si un hébergeur bloque les sondes ICMP ? Un site sera déclaré indisponible alors qu'il est peut-être tout à fait fonctionnel. | M. Durant | RM-01, RM-06, EF-03.2 | Réponse 16/10 : Compléter avec test Layer 4 |
+| Q-03 | Comment le temps de chargement applicatif doit-il être mesuré ? Chargement du HTML uniquement, ou bien de l'ensemble des ressources de la page dans le navigateur ? Faut-il suivre les redirections ? | M. Durant | RM-03, RM-04, RM-08 | 16/10 : Réflexion en cours, la réponse sera apportée en cours de projet.  En attendant : Simple mesure de la première réponse HTTP. |
+| Q-04 | Pour la disponibilité Layer 3, quels sont les paramétrages à prévoir ? Nombre/fréquences des sondes ? Quel taux de réussite ? | M. Durant | RM-01 | Réponse 16/10 : Envoi de 6 sondes, test OK si min. 50% de réussite |
+| Q-05 | Comment l'hôte est-il déduit de l'URL ? Comment gérer la résolution DNS, IPv4/IPv6, plusieurs IP et les sites derrière un CDN ? | M. Durant | RM-01, RM-02 | Réponse 16/10 : Faire une résolution DNS IPv4 et appliquer le test sur la première IP reçue. IPv6 pourrait être traité ultérieurement. |
 | Q-06 | RGPD : quelles données personnelles sont réellement traitées (URL clients, logs) ? La conservation « durée du contrat » est-elle compatible ? | M. Durant | Contraintes, D-01 | Ouverte |
 | Q-07 | Timeout : Après combien de temps sans réponse un test est-il considéré comme échoué? | M. Durant | EF-03.5 | Ouverte |
