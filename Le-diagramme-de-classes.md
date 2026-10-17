@@ -7,7 +7,7 @@
 
 
 > **Réflexions pédagogiques** 
-> - L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Cet historique illustre la démarche itérative de conception : chaque version est remise en question et les choix re-réfléchis.  L'objectif suivi est d'obtenir une version la plus simple possible tout en arrivant à intégrer l'entièreté des subtilités du cahier des charges.  L'établissement de diagrammes de séquence a également permis de faire évoluer le diagramme de classe.  De même, cette réflexion a mis à jour des manques au niveau du cahier des charges, illustrant là aussi l'importance des questionnements que cette phase de modélisation amène.  
+> - L'historique de ces itérations est repris dans [[cette page|Historique du diagramme de classes]]. Cet historique illustre la démarche itérative de conception : chaque version est remise en question et les choix re-réfléchis.  L'objectif suivi est d'obtenir une version la plus simple possible tout en arrivant à intégrer l'entièreté des subtilités du cahier des charges.  L'établissement de [[diagrammes de séquence|Quelques diagrammes de séquence]] a également permis de faire évoluer le diagramme de classe.  De même, cette réflexion a mis à jour des manques au niveau du cahier des charges, illustrant là aussi l'importance des questionnements que cette phase de modélisation amène.  
 > - Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  Notez que ce diagramme "manuscrit" n'est somme toute pas si éloigné de la version produite par IA, amenant à questionner l'apport concret de cet outil.  
 
 
