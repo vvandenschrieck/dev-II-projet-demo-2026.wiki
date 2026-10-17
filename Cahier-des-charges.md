@@ -132,7 +132,7 @@ Le produit visé doit permettre la surveillance de la disponibilité et des perf
 | F-05 | Recevoir une alerte en cas d'indisponibilité d'un site web | Utilisateur | Souhaitable |
 | F-06 | Configurer les tests pour chaque site | Utilisateur | Optionnel |
 
-Le MVP sera basé sur une version allégée des fonctionnalités F-01 à F-02 : le système permettra à l'utilisateur d'indiquer un ou plusieurs sites web à surveiller et lui donnera une vue d'ensemble de l'état global des sites web sur base d'une batterie de tests de disponibilité Layer 3.
+Le MVP sera basé sur une version allégée des fonctionnalités F-01 à F-02 : le système permettra à l'utilisateur d'indiquer un ou plusieurs sites web à surveiller et lui donnera une vue d'ensemble de l'état global des sites web sur base d'une batterie de tests de disponibilité applicative sur la page principal.
 
 Les fonctionnalités F-01 à F-03 sont détaillées ci-dessous sous forme d'exigences. Les autres fonctionnalités seront précisées au fur et à mesure de l'avancement du projet, après ajustement du périmètre et validation par M. Durant.
 
