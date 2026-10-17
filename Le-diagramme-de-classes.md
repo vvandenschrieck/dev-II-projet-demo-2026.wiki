@@ -2,7 +2,8 @@
 # Diagramme de classes
 
 Ce diagramme a été créé sur base du [[cahier des charges]].  
-La version présentée ci-dessous est celle obtenue après de nombreuses itérations issue à la fois d'une première proposition manuscrite et d'une proposition de l'IA Claude 
+La version présentée ci-dessous est celle obtenue après de nombreuses itérations issue à la fois d'une première proposition manuscrite et d'une proposition de l'IA Claude.  
+L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  
 
 
 ```mermaid
@@ -112,7 +113,7 @@ classDiagram
         INCONNU
     }
 
-    note "Légende des éléments non UML\n• Fond bleu : classes centrales du modèle.\n• «dataclass frozen» : classe Python immuable (@dataclass(frozen=True)).\n• Méthode sans paramètre (uri_principale(), pages(), uri()) : propriété en lecture seule (@property).\n• Méthode suivie de * : méthode abstraite ; Testeur est donc une classe abstraite (ABC).\n• Types notés en Python : str, float, datetime, X | None, list[X], tuple[X, ...], frozenset[X], Callable.\n• Rôle d'une association : -nom à côté de la multiplicité = attribut privé de la classe source.\n• Dépendances (pointillés) : sans multiplicité ni rôle, car aucun attribut n'est conservé."
+    
 
     style Site fill:#dbe7ff,stroke:#2f5bb7,stroke-width:2px
     style Testeur fill:#dbe7ff,stroke:#2f5bb7,stroke-width:2px
@@ -120,3 +121,11 @@ classDiagram
     style Mesure fill:#dbe7ff,stroke:#2f5bb7,stroke-width:2px
     style Page fill:#dbe7ff,stroke:#2f5bb7,stroke-width:2px
 ```
+## Légende des éléments non UML : 
+- Fond bleu : classes centrales du modèle. 
+- «dataclass frozen» : classe Python immuable (@dataclass(frozen=True)).
+- Méthode sans paramètre (uri_principale(), pages(), uri()) : propriété en lecture seule (@property).
+- Méthode suivie de * : méthode abstraite ; Testeur est donc une classe abstraite (ABC).
+- Types notés en Python : str, float, datetime, X | None, list[X], tuple[X, ...], frozenset[X], Callable.
+- Rôle d'une association : -nom à côté de la multiplicité = attribut privé de la classe source.
+- Dépendances (pointillés) : sans multiplicité ni rôle, car aucun attribut n'est conservé."
