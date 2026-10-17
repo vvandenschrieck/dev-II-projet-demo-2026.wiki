@@ -2,7 +2,9 @@
 
 > **Diagrammes générés en collaboration avec l'IA.** Ces diagrammes ont été produits par l'IA Claude (Anthropic), modèle Opus 5.5, les 16 et 17 octobre 2026, à partir du diagramme de classes v0.7 et du cahier des charges v0.8, sous la direction de l'enseignante. Les textes explicatifs ont été rédigés par l'IA le 17 octobre 2026.
 
-Les deux diagrammes ci-dessous décrivent le cas d'utilisation F-03. Ils vérifient que le diagramme de classes v0.7 permet de réaliser ce scénario : chaque message correspond à une méthode ou à une propriété du diagramme de classes.
+Les deux diagrammes ci-dessous (au format Mermaid) décrivent le cas d'utilisation F-03. Ils vérifient que le diagramme de classes v0.7 permet de réaliser ce scénario : chaque message correspond à une méthode ou à une propriété du diagramme de classes.
+
+Ces diagrammes permettent de compléter le diagramme de classes par les méthodes, et permettent de requestionner la modélisation : qui fait quelle action?  En général, la responsabilité d'une action (le destinataire d'un message) est attribué à la classe qui possède les données (état) nécessaires pour sa réalisation.   
 
 ## Scénario nominal : test lancé à la demande
 
