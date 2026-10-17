@@ -18,6 +18,8 @@
 | v0.6 | 09/10/2026 | Mise à jour des exigences suite à la conception du diagramme Use Case | Relecture par Claude Sonnet 5.5 | 
 | v0.7 | 10/10/2026 | Ajout critère d'unicité des pages web | Aucun | 
 | v0.8 | 16/10/2026 | Réponses aux questions ouvertes | Aucun | 
+| v0.9 | 17/10/2026 | Modification du MVP : un test L7 apporte plus de valeur qu'un test L3, sans changer la complexité de l'implémentation | Changement suite à un questionnement de l'IA sur la qualité du MVP | 
+
  
 **Validation par le client M. Durant :** Cahier des charges validé le 16 octobre 2026.
 
