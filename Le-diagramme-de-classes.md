@@ -3,10 +3,15 @@
 
 
 
-> **Diagramme généré en collaboration avec l'IA.** Ce diagramme a été rédigé par l'IA Claude (Anthropic), modèle Opus 5.5, les 15 et 16 octobre 2026, suite à de nombreuses itérations au départ d'une proposition manuscrite créée en parallèle d'une proposition IA.  La version présentée ci-dessous est la v0.7.   L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  
+> **Diagramme généré en collaboration avec l'IA.** Ce diagramme a été rédigé par l'IA Claude (Anthropic), modèle Opus 5.5, les 15 et 16 octobre 2026, suite à de nombreuses itérations au départ d'une proposition manuscrite créée en parallèle d'une proposition IA.  La version présentée ci-dessous est la v0.7.   
 
 
-Ce diagramme de classes est exprimé au format textuel Mermaid, dont le rendu est supporté nativement par les Wikis Github.  
+> **Réflexions pédagogiques** 
+> - L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Cet historique illustre la démarche itérative de conception : chaque version est remise en question et les choix re-réfléchis.  L'objectif suivi est d'obtenir une version la plus simple possible tout en arrivant à intégrer l'entièreté des subtilités du cahier des charges.  L'établissement de diagrammes de séquence a également permis de faire évoluer le diagramme de classe.  De même, cette réflexion a mis à jour des manques au niveau du cahier des charges, illustrant là aussi l'importance des questionnements que cette phase de modélisation amène.  
+> - Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  Notez que ce diagramme "manuscrit" n'est somme toute pas si éloigné de la version produite par IA, amenant à questionner l'apport concret de cet outil.  
+
+
+Le diagramme de classes est exprimé au format textuel Mermaid, dont le rendu est supporté nativement par les Wikis Github.  
 
 
 ```mermaid
