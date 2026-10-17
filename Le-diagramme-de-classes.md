@@ -1,12 +1,12 @@
 
 # Diagramme de classes
 
-Ce diagramme a été créé sur base du [[cahier des charges]].  
-La version présentée ci-dessous est celle obtenue après de nombreuses itérations issue à la fois d'une première proposition manuscrite et d'une proposition de l'IA Claude.  
 
-L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  
 
-Ce diagramme est exprimé au format textuel Mermaid, dont le rendu est supporté nativement par les Wikis Github.  
+> **Diagramme généré en collaboration avec l'IA.** Ce diagramme a été rédigé par l'IA Claude (Anthropic), modèle Opus 5.5, les 15 et 16 octobre 2026, suite à de nombreuses itérations au départ d'une proposition manuscrite créée en parallèle d'une proposition IA.  La version présentée ci-dessous est la v0.7.   L'historique de ces itérations est repris dans [[cette page|historique diagramme classes]]. Une version (antérieure à l'IA) d'un autre diagramme de classes pour cette même problématique est également montrée dans cet historique.  
+
+
+Ce diagramme de classes est exprimé au format textuel Mermaid, dont le rendu est supporté nativement par les Wikis Github.  
 
 
 ```mermaid
