@@ -6,4 +6,4 @@ Il contient :
 - Le [[diagrammes Use Case et les fiches correspondantes|Diagramme Use Case et fiches]]
 - [[Le diagramme de classes]]
 - [[Quelques diagrammes de séquence]]
-- [[MVP - Minimum Viable Product]]
+- [[MVP ‐ Minimum Viable Product]]
