@@ -20,7 +20,7 @@ classDiagram
     direction TB
 
     class RegistreSites {
-        +site(nom: str) Site
+        +trouver_site(nom: str) Site
     }
     class Site {
         -nom: str
