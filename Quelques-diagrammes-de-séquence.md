@@ -35,7 +35,7 @@ sequenceDiagram
 
     Note over I: testeurs = [TesteurIcmp, TesteurTcp, TesteurHttp]<br/>et config créés au démarrage
     U->>I: demande un test sur le site « nom »
-    I->>G: site(nom)
+    I->>G: trouver_site(nom)
     G-->>I: site
     I->>+S: lancer_batterie(testeurs, config, MANUEL, horloge)
     S->>B: «create» BatterieTests(horodatage, MANUEL)
