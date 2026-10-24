@@ -54,7 +54,7 @@ classDiagram
  
     class RegistreSites {
         +ajouter_site(nom: str, uri_principale: str) Site
-        +site(nom: str) Site
+        +trouver_site(nom: str) Site
         +sites() tuple[Site, ...]
     }
     class Site {
