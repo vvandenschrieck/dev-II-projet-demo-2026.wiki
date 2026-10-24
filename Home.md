@@ -7,3 +7,4 @@ Il contient :
 - [[Le diagramme de classes]]
 - [[Quelques diagrammes de séquence]]
 - [[MVP ‐ Minimum Viable Product]]
+- Le [[planning des itérations suivantes|Planning]] 
