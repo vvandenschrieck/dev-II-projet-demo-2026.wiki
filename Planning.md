@@ -1,6 +1,6 @@
 Après le [[MVP | MVP ‐ Minimum Viable Product]], le projet évoluera selon les étapes suivantes : 
 
-# [DONE] Etape 1 : Compléter et automatiser la surveillance
+# [DONE] Sprint 1 : Compléter et automatiser la surveillance
 
 - [x] EF-03.2 : Développer l'ensemble des testeurs (Layer 3, Layer 4, Layer 7)
 - [x] EF-03.3 : Tests de performance
@@ -8,11 +8,11 @@ Après le [[MVP | MVP ‐ Minimum Viable Product]], le projet évoluera selon le
 - [x] EF-02.3 : Affichage rafraîchit à chaque test
 - [x] EF-03.7 : Déclencher automatiquement les tests à une fréquence donnée
 
-# Etape 2 : Gestion des pages d'un site
+# Sprint 2 : Gestion des pages d'un site
 
-- EF-01.4 : Ajout de pages web
-- EF-01.6 : Unicité des pages web
-- EF-01.2 et EF-01.3 : Modification d'un site
+- [ ] EF-01.4 : Ajout de pages web
+- [ ] EF-01.6 : Unicité des pages web
+- [ ] EF-01.2 et EF-01.3 : Modification d'un site
 
 
 
