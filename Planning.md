@@ -11,9 +11,14 @@ Après le [[MVP | MVP ‐ Minimum Viable Product]], le projet évoluera selon le
 # Sprint 2 : Gestion des pages d'un site
 
 - [ ] EF-01.4 : Ajout de pages web
+- [ ] EF-01.5 : Suppression de pages web
 - [ ] EF-01.6 : Unicité des pages web
 - [ ] EF-01.2 et EF-01.3 : Modification d'un site
 
+# Sprint 3 : Interfaces utilisateur
+
+- [ ] Ajout du dashboard (TUI active, GUI passive)
+- [ ] GUI et TUI actives
 
 
 # Etat d'avancement global
