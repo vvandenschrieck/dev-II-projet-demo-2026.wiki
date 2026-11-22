@@ -8,3 +8,4 @@ Il contient :
 - [[Quelques diagrammes de séquence]]
 - [[MVP ‐ Minimum Viable Product]]
 - Le [[planning des itérations suivantes|Planning]] 
+- Une page illustrant [[différents approches de gestion d'interfaces utilisateur|Gestion des interfaces utilisateurs]].  
