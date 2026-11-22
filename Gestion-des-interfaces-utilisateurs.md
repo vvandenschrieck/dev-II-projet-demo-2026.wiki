@@ -1,5 +1,6 @@
+**Page générée par IA :** *Cette page a été générée par l'IA Claude (Anthropic), modèle Sonnet 5.5, le 22 novembre 2026. Elle s'appuie sur l'historique Git du projet-démo (commits, tags et extraits de code cités), sur le diaporama du cours « Séparer et synchroniser les interfaces : Observer, MVC et MVP » et sur des échanges avec l'enseignante, qui en a relu et ajusté le contenu. Les exécutions mentionnées (exemple d'abonnement, recherches grep, scénarios de test manuels du présentateur simple) ont été vérifiées dans le dépôt lors de la génération ; le lancement des interfaces et du dashboard n'a pas été testé.*
 
-
+---
 
 Cette page accompagne le cours sur l'architecture (Observer, MVC et MVP). Elle permet de **rejouer le cours en naviguant dans le projet-démo** : à chaque étape sont indiqués les commits concernés, la commande pour lancer le projet et les éléments à observer.
 
